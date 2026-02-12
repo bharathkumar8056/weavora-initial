@@ -89,7 +89,7 @@ export default function CottonBedsheetsPage() {
           <div className="grid lg:grid-cols-2 gap-8 mb-12">
             {/* Material Details Card */}
             <Card className="border-0 shadow-lg overflow-hidden">
-              <CardHeader className="bg-gradient-to-r from-primary/10 to-secondary/10 border-b">
+              <CardHeader className="bg-gradient-to-r from-primary/10 to-secondary/10 border-b py-4">
                 <CardTitle className="text-2xl">Material & Weave</CardTitle>
               </CardHeader>
               <CardContent className="p-8">
@@ -114,7 +114,7 @@ export default function CottonBedsheetsPage() {
 
             {/* Thread Count Options Card */}
             <Card className="border-0 shadow-lg overflow-hidden">
-              <CardHeader className="bg-gradient-to-r from-primary/10 to-secondary/10 border-b">
+              <CardHeader className="bg-gradient-to-r from-primary/10 to-secondary/10 border-b py-4">
                 <CardTitle className="text-2xl">Thread Count Options</CardTitle>
               </CardHeader>
               <CardContent className="p-8">
@@ -147,7 +147,7 @@ export default function CottonBedsheetsPage() {
 
           {/* Comprehensive Information */}
           <Card className="border-0 shadow-lg mb-8">
-            <CardHeader className="bg-gradient-to-r from-primary/10 to-secondary/10 border-b">
+            <CardHeader className="bg-gradient-to-r from-primary/10 to-secondary/10 border-b py-4">
               <CardTitle className="text-2xl">Understanding Thread Count (TC)</CardTitle>
             </CardHeader>
             <CardContent className="p-8">
@@ -173,7 +173,7 @@ export default function CottonBedsheetsPage() {
 
           {/* Benefits Card */}
           <Card className="border-0 shadow-lg">
-            <CardHeader className="bg-gradient-to-r from-primary/10 to-secondary/10 border-b">
+            <CardHeader className="bg-gradient-to-r from-primary/10 to-secondary/10 border-b py-4">
               <CardTitle className="text-2xl">Premium Benefits</CardTitle>
             </CardHeader>
             <CardContent className="p-8">
@@ -260,7 +260,7 @@ export default function CottonBedsheetsPage() {
         <div className="container mx-auto px-4">
           <div className="max-w-3xl mx-auto">
             <Card className="border-0 shadow-lg">
-              <CardHeader className="bg-gradient-to-r from-primary/10 to-secondary/10 border-b">
+              <CardHeader className="bg-gradient-to-r from-primary/10 to-secondary/10 border-b py-4">
                 <CardTitle className="text-2xl">Care Instructions</CardTitle>
               </CardHeader>
               <CardContent className="p-8">

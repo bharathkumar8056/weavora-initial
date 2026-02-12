@@ -89,7 +89,7 @@ export default function CottonTowelsPage() {
           <div className="grid lg:grid-cols-2 gap-8 mb-12">
             {/* Weight Options Card */}
             <Card className="border-0 shadow-lg overflow-hidden">
-              <CardHeader className="bg-gradient-to-r from-primary/10 to-secondary/10 border-b">
+              <CardHeader className="bg-gradient-to-r from-primary/10 to-secondary/10 border-b py-4">
                 <CardTitle className="text-2xl">Weight & Size Options</CardTitle>
               </CardHeader>
               <CardContent className="p-8">
@@ -124,7 +124,7 @@ export default function CottonTowelsPage() {
 
             {/* Material & Features Card */}
             <Card className="border-0 shadow-lg overflow-hidden">
-              <CardHeader className="bg-gradient-to-r from-primary/10 to-secondary/10 border-b">
+              <CardHeader className="bg-gradient-to-r from-primary/10 to-secondary/10 border-b py-4">
                 <CardTitle className="text-2xl">Material & Features</CardTitle>
               </CardHeader>
               <CardContent className="p-8">
@@ -155,7 +155,7 @@ export default function CottonTowelsPage() {
 
           {/* Understanding GSM */}
           <Card className="border-0 shadow-lg mb-8">
-            <CardHeader className="bg-gradient-to-r from-primary/10 to-secondary/10 border-b">
+            <CardHeader className="bg-gradient-to-r from-primary/10 to-secondary/10 border-b py-4">
               <CardTitle className="text-2xl">Understanding GSM (Grams Per Square Meter)</CardTitle>
             </CardHeader>
             <CardContent className="p-8">
@@ -181,7 +181,7 @@ export default function CottonTowelsPage() {
 
           {/* Premium Benefits */}
           <Card className="border-0 shadow-lg">
-            <CardHeader className="bg-gradient-to-r from-primary/10 to-secondary/10 border-b">
+            <CardHeader className="bg-gradient-to-r from-primary/10 to-secondary/10 border-b py-4">
               <CardTitle className="text-2xl">Premium Quality Features</CardTitle>
             </CardHeader>
             <CardContent className="p-8">
@@ -268,7 +268,7 @@ export default function CottonTowelsPage() {
         <div className="container mx-auto px-4">
           <div className="max-w-3xl mx-auto">
             <Card className="border-0 shadow-lg">
-              <CardHeader className="bg-gradient-to-r from-primary/10 to-secondary/10 border-b">
+              <CardHeader className="bg-gradient-to-r from-primary/10 to-secondary/10 border-b py-4">
                 <CardTitle className="text-2xl">Care & Maintenance Instructions</CardTitle>
               </CardHeader>
               <CardContent className="p-8">

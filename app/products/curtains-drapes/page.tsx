@@ -81,7 +81,7 @@ export default function CurtainsDrapesPage() {
 
           <div className="grid lg:grid-cols-2 gap-8 mb-12">
             <Card className="border-0 shadow-lg overflow-hidden">
-              <CardHeader className="bg-gradient-to-r from-primary/10 to-secondary/10 border-b">
+              <CardHeader className="bg-gradient-to-r from-primary/10 to-secondary/10 border-b py-4">
                 <CardTitle className="text-2xl">Features & Materials</CardTitle>
               </CardHeader>
               <CardContent className="p-8">
@@ -104,7 +104,7 @@ export default function CurtainsDrapesPage() {
             </Card>
 
             <Card className="border-0 shadow-lg overflow-hidden">
-              <CardHeader className="bg-gradient-to-r from-primary/10 to-secondary/10 border-b">
+              <CardHeader className="bg-gradient-to-r from-primary/10 to-secondary/10 border-b py-4">
                 <CardTitle className="text-2xl">Customization Options</CardTitle>
               </CardHeader>
               <CardContent className="p-8">
@@ -125,7 +125,7 @@ export default function CurtainsDrapesPage() {
           </div>
 
           <Card className="border-0 shadow-lg">
-            <CardHeader className="bg-gradient-to-r from-primary/10 to-secondary/10 border-b">
+            <CardHeader className="bg-gradient-to-r from-primary/10 to-secondary/10 border-b py-4">
               <CardTitle className="text-2xl">Design & Functionality</CardTitle>
             </CardHeader>
             <CardContent className="p-8">
@@ -181,7 +181,7 @@ export default function CurtainsDrapesPage() {
       <section className="py-20 bg-card/50">
         <div className="container mx-auto px-4 max-w-3xl">
           <Card className="border-0 shadow-lg">
-            <CardHeader className="bg-gradient-to-r from-primary/10 to-secondary/10 border-b">
+            <CardHeader className="bg-gradient-to-r from-primary/10 to-secondary/10 border-b py-4">
               <CardTitle className="text-2xl">Care Instructions</CardTitle>
             </CardHeader>
             <CardContent className="p-8 space-y-6">

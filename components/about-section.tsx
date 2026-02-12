@@ -87,10 +87,10 @@ export function AboutSection() {
           <h3 className="font-outfit font-bold text-3xl text-primary mb-12 text-center">Why Choose Weavora Fabrics?</h3>
           <div className="grid md:grid-cols-2 gap-8">
             <Card className="border-0 shadow-lg">
-              <CardHeader className="bg-gradient-to-r from-primary/10 to-secondary/10 border-b">
-                <CardTitle className="flex items-center gap-3">
-                  <Award className="h-6 w-6 text-secondary" />
-                  Quality Excellence
+              <CardHeader className="bg-gradient-to-r from-primary/10 to-secondary/10 border-b py-6">
+                <CardTitle className="flex items-center justify-center gap-3 text-center">
+                  <Award className="h-6 w-6 text-secondary flex-shrink-0" />
+                  <span>Quality Excellence</span>
                 </CardTitle>
               </CardHeader>
               <CardContent className="p-6 space-y-4 text-muted-foreground">
@@ -107,10 +107,10 @@ export function AboutSection() {
             </Card>
 
             <Card className="border-0 shadow-lg">
-              <CardHeader className="bg-gradient-to-r from-primary/10 to-secondary/10 border-b">
-                <CardTitle className="flex items-center gap-3">
-                  <Zap className="h-6 w-6 text-secondary" />
-                  Advanced Manufacturing
+              <CardHeader className="bg-gradient-to-r from-primary/10 to-secondary/10 border-b py-6">
+                <CardTitle className="flex items-center justify-center gap-3 text-center">
+                  <Zap className="h-6 w-6 text-secondary flex-shrink-0" />
+                  <span>Advanced Manufacturing</span>
                 </CardTitle>
               </CardHeader>
               <CardContent className="p-6 space-y-4 text-muted-foreground">
@@ -127,10 +127,10 @@ export function AboutSection() {
             </Card>
 
             <Card className="border-0 shadow-lg">
-              <CardHeader className="bg-gradient-to-r from-primary/10 to-secondary/10 border-b">
-                <CardTitle className="flex items-center gap-3">
-                  <Heart className="h-6 w-6 text-secondary" />
-                  Customer Focus
+               <CardHeader className="bg-gradient-to-r from-primary/10 to-secondary/10 border-b py-6">
+                <CardTitle className="flex items-center justify-center gap-3 text-center">
+                  <Heart className="h-6 w-6 text-secondary flex-shrink-0" />
+                  <span>Customer Focus</span>
                 </CardTitle>
               </CardHeader>
               <CardContent className="p-6 space-y-4 text-muted-foreground">
@@ -147,10 +147,10 @@ export function AboutSection() {
             </Card>
 
             <Card className="border-0 shadow-lg">
-              <CardHeader className="bg-gradient-to-r from-primary/10 to-secondary/10 border-b">
-                <CardTitle className="flex items-center gap-3">
-                  <Target className="h-6 w-6 text-secondary" />
-                  Sustainability Commitment
+              <CardHeader className="bg-gradient-to-r from-primary/10 to-secondary/10 border-b py-6">
+                <CardTitle className="flex items-center justify-center gap-3 text-center">
+                  <Target className="h-6 w-6 text-secondary flex-shrink-0" />
+                  <span>Sustainability Commitment</span>
                 </CardTitle>
               </CardHeader>
               <CardContent className="p-6 space-y-4 text-muted-foreground">

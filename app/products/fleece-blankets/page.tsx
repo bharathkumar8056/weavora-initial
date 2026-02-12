@@ -92,7 +92,7 @@ export default function FleeceBlanketsPage() {
           <div className="grid lg:grid-cols-2 gap-8 mb-12">
             {/* Sizes Card */}
             <Card className="border-0 shadow-lg overflow-hidden">
-              <CardHeader className="bg-gradient-to-r from-primary/10 to-secondary/10 border-b">
+              <CardHeader className="bg-gradient-to-r from-primary/10 to-secondary/10 border-b py-6">
                 <CardTitle className="text-2xl">Available Sizes</CardTitle>
               </CardHeader>
               <CardContent className="p-8">
@@ -111,7 +111,7 @@ export default function FleeceBlanketsPage() {
 
             {/* Features Card */}
             <Card className="border-0 shadow-lg overflow-hidden">
-              <CardHeader className="bg-gradient-to-r from-primary/10 to-secondary/10 border-b">
+              <CardHeader className="bg-gradient-to-r from-primary/10 to-secondary/10 border-b py-6">
                 <CardTitle className="text-2xl">Premium Features</CardTitle>
               </CardHeader>
               <CardContent className="p-8">
@@ -136,7 +136,7 @@ export default function FleeceBlanketsPage() {
 
           {/* Material Information */}
           <Card className="border-0 shadow-lg">
-            <CardHeader className="bg-gradient-to-r from-primary/10 to-secondary/10 border-b">
+            <CardHeader className="bg-gradient-to-r from-primary/10 to-secondary/10 border-b py-6">
               <CardTitle className="text-2xl">Material & Construction</CardTitle>
             </CardHeader>
             <CardContent className="p-8">
@@ -203,7 +203,7 @@ export default function FleeceBlanketsPage() {
         <div className="container mx-auto px-4">
           <div className="max-w-3xl mx-auto">
             <Card className="border-0 shadow-lg">
-              <CardHeader className="bg-gradient-to-r from-primary/10 to-secondary/10 border-b">
+              <CardHeader className="bg-gradient-to-r from-primary/10 to-secondary/10 border-b py-4">
                 <CardTitle className="text-2xl">Care Instructions</CardTitle>
               </CardHeader>
               <CardContent className="p-8">

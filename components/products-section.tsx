@@ -107,6 +107,26 @@ export function ProductsSection() {
       image: "/sofa-covers-cotton-premium.jpg",
       popular: false,
     },
+    {
+      id: 11,
+      name: "Hotel & Hospital Bedsheets",
+      slug: "hotel-hospital-bedsheets",
+      description:
+        "Premium institutional-grade bedsheets designed for hotels and hospitals. High thread count, superior durability, and easy maintenance for commercial use.",
+      features: ["Institutional Grade", "High TC", "Easy Maintenance", "Durable"],
+      image: "/hotel-hospital-bedsheets-premium.jpg",
+      popular: true,
+    },
+    {
+      id: 12,
+      name: "Quilts / Comforters / Duvets",
+      slug: "quilts-comforters-duvets",
+      description:
+        "Premium quilts, comforters, and duvets in various designs and sizes. Lightweight, breathable, and perfect for all-season comfort.",
+      features: ["Multiple Designs", "All Season", "Breathable", "Premium Filling"],
+      image: "/quilt-comforter-duvet-premium.jpg",
+      popular: true,
+    },
   ]
 
   const handleGetQuote = (productName: string) => {

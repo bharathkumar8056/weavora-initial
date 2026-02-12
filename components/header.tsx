@@ -70,7 +70,7 @@ export function Header() {
           <Link href="/" className="flex items-center space-x-3" onClick={() => handleNavClick("/")}>
             <div className="w-12 h-12 bg-secondary rounded-md flex items-center justify-center overflow-hidden">
               <Image
-                src="/assets/weavora.jpeg"
+                src="/assets/weavora-logo.png"
                 alt="Weavora Fabrics Logo"
                 width={48}
                 height={48}

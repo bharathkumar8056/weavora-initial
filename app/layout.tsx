@@ -22,19 +22,19 @@ export const metadata: Metadata = {
   icons: {
     icon: [
       {
-        url: "/assets/weavora.jpeg",
+        url: "/assets/weavora-logo2.jpeg",
         media: "(prefers-color-scheme: light)",
       },
       {
-        url: "/assets/weavora.jpeg",
+        url: "/assets/weavora-logo2.jpeg",
         media: "(prefers-color-scheme: dark)",
       },
       {
-        url: "/assets/weavora.jpegg",
+        url: "/assets/weavora-logo2.jpeg",
         type: "image/svg+xml",
       },
     ],
-    apple: "/assets/weavora.jpeg",
+    apple: "/assets/weavora-logo2.jpeg",
   },
 }
 

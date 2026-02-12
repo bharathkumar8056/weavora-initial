@@ -19,6 +19,8 @@ export function Footer() {
     { href: "/products/fleece-blankets", label: "Fleece Blankets" },
     { href: "/products/cotton-bedsheets", label: "Cotton Bedsheets" },
     { href: "/products/cotton-towels", label: "Cotton Towels" },
+    { href: "/products/hotel-hospital-bedsheets", label: "Hotel & Hospital Bedsheets" },
+    { href: "/products/quilts-comforters-duvets", label: "Quilts / Comforters / Duvets" },
   ]
 
   const handleNavClick = () => {
@@ -36,7 +38,7 @@ export function Footer() {
             <div className="flex items-center space-x-2 mb-6">
               <div className="w-10 h-10 bg-secondary rounded-md flex items-center justify-center overflow-hidden">
                 <Image
-                  src="/assets/weavora.jpeg"
+                  src="/assets/weavora-logo.png"
                   alt="Weavora Fabrics Logo"
                   width={40}
                   height={40}
