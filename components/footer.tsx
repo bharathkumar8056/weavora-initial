@@ -129,7 +129,9 @@ export function Footer() {
               </div>
               <div className="flex items-center gap-3">
                 <Mail className="h-5 w-5 text-secondary" />
-                <span className="text-white/80 text-sm">weavorafabrics@gmail.com</span>
+                <span className="text-white/80 text-sm">info@weavorafabrics.com
+                <br/> sales@weavorafabrics.com
+                </span>
               </div>
               <div className="text-white/80 text-sm">
                 <p className="font-semibold">GSTIN: 33AYTPR1244G1Z9</p>

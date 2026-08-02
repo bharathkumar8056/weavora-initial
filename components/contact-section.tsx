@@ -46,7 +46,8 @@ Please provide more information and a quote.`
     {
       icon: Mail,
       title: "Email",
-      details: ["weavorafabrics@gmail.com", "Quick Response Guaranteed"],
+      details: ["info@weavorafabrics.com",
+        "sales@weavorafabrics.com", "Quick Response Guaranteed"],
     },
     {
       icon: Clock,
