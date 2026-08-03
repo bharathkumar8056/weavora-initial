@@ -119,7 +119,7 @@ export function Footer() {
                 <MapPin className="h-5 w-5 text-secondary flex-shrink-0 mt-0.5" />
                 <div className="text-white/80 text-sm">
                   <p>311D, Saminathan Nagar</p>
-                  <p>Pasupathibalayam Post, Karur</p>
+                  <p>Pasupathipalayam Post, Karur</p>
                   <p>Tamil Nadu - 639004, India</p>
                 </div>
               </div>

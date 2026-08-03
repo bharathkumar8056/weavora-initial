@@ -36,7 +36,7 @@ Please provide more information and a quote.`
     {
       icon: MapPin,
       title: "Address",
-      details: ["311D, Saminathan Nagar", "Pasupathibalayam Post, Karur", "Tamil Nadu - 639004, India"],
+      details: ["311D, Saminathan Nagar", "Pasupathipalayam Post, Karur", "Tamil Nadu - 639004, India"],
     },
     {
       icon: Phone,
@@ -211,7 +211,7 @@ Please provide more information and a quote.`
               <div className="text-center">
                 <MapPin className="h-12 w-12 text-secondary mx-auto mb-4" />
                 <h3 className="font-semibold text-lg text-primary mb-2">Visit Our Manufacturing Facility</h3>
-                <p className="text-muted-foreground">311D, Saminathan Nagar, Pasupathibalayam Post, Karur</p>
+                <p className="text-muted-foreground">311D, Saminathan Nagar, Pasupathipalayam Post, Karur</p>
                 <p className="text-muted-foreground text-sm mt-2">Premium Fabric Manufacturing & Distribution Center</p>
                 <p className="text-muted-foreground text-sm mt-1">GSTIN: 33AYTPR1244G1Z9</p>
               </div>
